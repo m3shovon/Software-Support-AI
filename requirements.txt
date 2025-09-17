@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+httpx
+python-dotenv
+pydantic
+typing-extensions
+python-multipart
+python-Levenshtein   # optional, for faster fuzzy matching; fallback to difflib
+rapidfuzz            # better fuzzy search (optional)
+pytest                # for tests
